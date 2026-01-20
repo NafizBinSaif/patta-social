@@ -1,0 +1,7 @@
+{
+  "name": "Patta Social",
+  "description": "A next-generation social platform with a virtual economy powered by Patta currency. Earn by engaging, spend by interacting.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
